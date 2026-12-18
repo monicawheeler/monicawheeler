@@ -2,7 +2,7 @@
 
 #### Hello 👋
 
-Technical Contributor bridging complex software architecture with team enablement. Focused on designing modern front-end platforms, optimizing developer workflows, and aligning technical execution with product vision. Champion of continuous learning, architectural excellence, and robust product delivery.
+Hands-on engineering leader. Building front-end platforms and enabling teams to ship human-first interfaces supported by practical AI.
 
 #### Contact me
 
